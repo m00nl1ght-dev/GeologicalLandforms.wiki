@@ -1,11 +1,11 @@
 Geological Landforms provides some XML extension points that modders can use.
 
-### `BiomeProperties`
+## BiomeProperties
 
 Authors of custom biomes can add this `DefModExtension` to their `BiomeDef`s to control the following properties:
 - Whether landforms are allowed to appear in the biome (it is also possible to disallow only specific landforms)
 - Whether the biome can be part of biome transitions (it is also possible to disallow only specific transition biomes)
-- Whether the biome should be treated as water-covered (use this for biomes that spawn in/on the ocean, like sea ice, islands, etc.)
+- Whether the biome should be treated as water-covered (biomes that spawn in/on the ocean, like sea ice, islands, etc.)
 
 Example usage:
 ```xml
